@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "/Users/munch/Desktop/Samples/wedding-photography",
+  "configFile": null,
+  "mode": "development",
+  "pid": 5622,
+  "startTime": "darwin:Tue Dec  8 15:02:15 2026",
+  "urls": {
+    "local": [
+      "http://localhost:5178/"
+    ],
+    "network": []
+  }
+}
